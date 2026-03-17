@@ -3,8 +3,8 @@
     --glass-bg: rgba(255, 255, 255, 0.03);
     --glass-border: rgba(255, 255, 255, 0.08);
     --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-    --color-x: #06b6d4;
-    /* Neon Cyan */
+    --color-x: #eab308;
+    /* Neon Yellow */
     --color-o: #ec4899;
     /* Neon Pink */
     --text-main: #f8fafc;
@@ -67,7 +67,7 @@ body {
 
 .neon-text {
     color: var(--color-x);
-    text-shadow: 0 0 10px rgba(6, 182, 212, 0.5), 0 0 20px rgba(6, 182, 212, 0.3);
+    text-shadow: 0 0 10px rgba(234, 179, 8, 0.5), 0 0 20px rgba(234, 179, 8, 0.3);
 }
 
 .score-board {
@@ -95,7 +95,7 @@ body {
 
 .player-x-score {
     color: var(--color-x);
-    border: 1px solid rgba(6, 182, 212, 0.2);
+    border: 1px solid rgba(234, 179, 8, 0.2);
 }
 
 .player-o-score {
@@ -114,7 +114,7 @@ body {
 .player-x {
     color: var(--color-x);
     font-weight: 500;
-    text-shadow: 0 0 8px rgba(6, 182, 212, 0.4);
+    text-shadow: 0 0 8px rgba(234, 179, 8, 0.4);
 }
 
 .player-o {
@@ -159,7 +159,7 @@ body {
 
 .cell.x {
     color: var(--color-x);
-    text-shadow: 0 0 15px rgba(6, 182, 212, 0.6);
+    text-shadow: 0 0 15px rgba(234, 179, 8, 0.6);
     animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -182,8 +182,8 @@ body {
 }
 
 .cell.winner.x {
-    background: rgba(6, 182, 212, 0.15);
-    box-shadow: 0 0 20px rgba(6, 182, 212, 0.3) inset;
+    background: rgba(234, 179, 8, 0.15);
+    box-shadow: 0 0 20px rgba(234, 179, 8, 0.3) inset;
     border-color: var(--color-x);
 }
 
